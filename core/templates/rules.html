@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container py-5">
+
+    <h2 class="fw-bold text-white mb-5 text-center">
+        <i class="bi bi-journal-check text-warning me-2"></i>
+        貸出しガイドライン・利用規則
+    </h2>
+
+    <div class="row g-4">
+
+        <!-- 手続き -->
+        <div class="col-md-6">
+            <div class="card h-100 border-0 rounded-4 p-4 rule-card">
+                <h5 class="fw-bold text-white mb-3">
+                    <i class="bi bi-clipboard-check text-info me-2"></i>
+                    貸出し手続き
+                </h5>
+                <ul class="text-white-50 mb-0">
+                    <li>アカウント登録・ログイン</li>
+                    <li>設備を選択し申請</li>
+                    <li>管理者の承認を待つ</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 規則 -->
+        <div class="col-md-6">
+            <div class="card h-100 border-0 rounded-4 p-4 rule-card">
+                <h5 class="fw-bold text-white mb-3">
+                    <i class="bi bi-shield-exclamation text-danger me-2"></i>
+                    取扱い・管理規則
+                </h5>
+                <ul class="text-white-50 mb-0">
+                    <li>破損・改造は禁止</li>
+                    <li>期限内に必ず返却</li>
+                    <li>破損時は速やかに報告</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- локальный стиль только для этой страницы -->
+<style>
+.rule-card {
+    background-color: rgba(61, 46, 46, 0.75);
+    transition: all 0.3s ease;
+}
+
+.rule-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(255, 77, 77, 0.25);
+}
+</style>
+
+{% endblock %}
